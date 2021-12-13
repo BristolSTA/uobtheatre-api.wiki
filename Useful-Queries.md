@@ -7,7 +7,7 @@ SELECT
     sum(bookingTotalPrice)
 FROM uobtheatre.public.bookings_booking as booking
 RIGHT JOIN
-    (SELECT id, production_id FROM uobtheatre.public.productions_performance WHERE production_id = 16) -- Select production
+    (SELECT id, production_id FROM uobtheatre.public.productions_performance WHERE production_id = <PRODUCTION ID HERE>) -- Select production
         as performance on booking.performance_id = performance.id
 LEFT JOIN uobtheatre.public.users_user as users on users.id = booking.user_id
 LEFT JOIN (
