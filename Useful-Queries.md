@@ -1,4 +1,5 @@
 # Get users and paid amounts for a production
+For a given production, gets a list of users with paid bookings, detailing their name, their email, the number of tickets they paid for and the total amount they paid (this is the amount that left their card, aka the booking total)
 ```sql
 SELECT
     users.first_name, users.last_name, users.email,
